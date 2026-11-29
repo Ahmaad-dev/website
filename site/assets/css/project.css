@@ -274,3 +274,4 @@ h2.wide{max-width:900px}
   .ba-col{padding:20px 18px}
   .facts{grid-template-columns:1fr 1fr;gap:16px 24px}
 }
+figcaption .lang-note{color:var(--amber-ink);opacity:.85}
